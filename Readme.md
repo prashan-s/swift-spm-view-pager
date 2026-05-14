@@ -18,30 +18,21 @@ Changelog:
 
 ## Installation
 
->**NOTE:** 
-> Release 2.0.1 provides support for Swift 4.2 & onwards . If you are using older versions of Swift, use previous releases.
-> 
-> This documentation is for Release 2.0.1. It slightly differs from previous releases. If you are looking for previous documentation, refer to **swift4.0** branch.
+### Swift Package Manager
 
-**Using Cocoapods**
+In Xcode:
 
-1. Add following in your podfile
-```
-pod 'ViewPager-Swift'
-```
-2. Type ```pod install``` in your terminal
-3. After installation, add ```import ViewPager_Swift``` module in your UIViewController, wherever you want to use ViewPager.
+1. Open your project.
+2. Go to **File > Add Package Dependencies**.
+3. Enter this repository URL.
+4. Select the required version, branch, or commit.
+5. Add the package product to your app target.
 
-**Manual Installation**
+Minimum supported iOS version: 15.6.
 
-Add 
+> SwiftPM platform declaration in `Package.swift` uses `.iOS(.v15)` because SwiftPM cannot represent iOS 15.6 exactly.
 
-1. ViewPager.swift
-2. ViewPagerOptions.swift 
-3. ViewPagerTab.swift
-4. ViewPagerTabView.swift 
-
-files in your project.All files are present inside ViewPager-Swift/Core directory.
+If you are consuming this repository before tagged releases are available, use a branch reference (for example `main` or your fork branch) when adding the package.
 
 ## Screenshots 
 
